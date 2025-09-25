@@ -1,0 +1,5 @@
+<div class="container">
+  <h1>Search</h1>
+  <app-search-bar (queryChange)="updateQuery($event)"></app-search-bar>
+  <app-search-results [query]="query" [results]="results"></app-search-results>
+</div>

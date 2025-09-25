@@ -1,0 +1,11 @@
+<div class="results">
+  <h2 *ngIf="query">Search Results</h2>
+  <div *ngIf="query && filteredResults.length === 0">
+    <p>No results found.</p>
+  </div>
+  <div *ngFor="let item of filteredResults" class="result-card">
+    <h3><a [href]="item.url" target="_blank">{{ item.title }}</a></h3>
+    <small class="url"><a [href]="item.url" target="_blank">{{ item.url }}</a></small>
+    <p>{{ item.desc }}</p>
+  </div>
+</div>
